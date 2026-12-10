@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lasthit",
+  "version": "${version}",
+  "name": "LastHit",
+  "description": "Tự bay tới boss, chờ máu rồi chém, chém last-hit. Menu: Right Shift. Bật/tắt: K.",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lasthit.LastHitClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
